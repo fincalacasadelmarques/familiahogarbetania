@@ -20,7 +20,7 @@ Es una web estática hecha a mano con HTML, CSS y un poco de JavaScript. No nece
 ## Cómo cambiar cosas
 
 - **Textos**: abre el `.html` de la página y cambia el texto entre las etiquetas (`<p>…</p>`, `<h2>…</h2>`).
-- **Fotos**: están en `img/`. Para cambiar una foto, sube otra con **el mismo nombre** (por ejemplo `img/familia.jpg`). Conviene que pese menos de 400 KB (unos 1600 px de ancho).
+- **Fotos**: están en `img/`. Para cambiar una foto, súbela con **un nombre nuevo** y cambia ese nombre en el `.html` (los navegadores guardan las fotos 7 días y con el mismo nombre seguirían mostrando la antigua). Conviene que pese menos de 400 KB (unos 1600 px de ancho).
 - **Vídeo de la portada**: `video/finca-portada.mp4` (fragmento estabilizado de los vídeos de dron; mientras carga se ve `img/portada-video.jpg`) (máximo 25 MB; mejor menos de 8 MB).
 - **Colores y tipografías**: al principio de `css/estilos.css`, en `:root`.
 - **Menú y pie de página**: se repiten en todas las páginas. Si añades o quitas una sección del menú, cámbiala en cada `.html`.
